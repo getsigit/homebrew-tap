@@ -4,17 +4,17 @@
 class Sigit < Formula
   desc 'A modular local inference LLM coding agent. Core component of siGit Factory.'
   homepage 'https://sigit.si/code'
-  version '1.7.10'
+  version '1.7.11'
   license 'Apache-2.0'
 
   on_macos do
     on_arm do
-      url 'https://github.com/getsigit/sigit/releases/download/v1.7.10/sigit-macos-arm64.tar.gz'
-      sha256 '2802e3a5a430e72b3c448e83e68509ad5668e4a19873b0ff0c917575400036f1'
+      url 'https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-macos-arm64.tar.gz'
+      sha256 'e6f11f8231087301396f3e69fa88973cba75823e72e12196221c334e6c014156'
     end
     on_intel do
-      url 'https://github.com/getsigit/sigit/releases/download/v1.7.10/sigit-macos-amd64.tar.gz'
-      sha256 'ab11cb079bb1a90e3534d3efe6ffd80cb98d4ca4ea43b378f25882acbf671bf5'
+      url 'https://github.com/getsigit/sigit/releases/download/v1.7.11/sigit-macos-amd64.tar.gz'
+      sha256 '03ad90b24eef45ff9670eb78b186b9aedcfe91a9478c4a02dfba03949f68ea99'
     end
   end
 
