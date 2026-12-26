@@ -82,4 +82,4 @@ Apache-2.0
 
 ## Copyright
 
-© 2026 PT Sigit Mitra Bangun ([siGit Code & Deploy](https://sigit.si)).
+© 2026 Seto Elkahfi, trading as siGit Code & Deploy ([sigit.si](https://sigit.si)).
